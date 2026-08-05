@@ -1,0 +1,324 @@
+#about {
+    width: 100%;
+    padding: 5rem clamp(2rem, 3vw, 3.5rem);
+    background-color: var(--bg-color);
+    position: relative;
+}
+
+
+.about-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.about-heading>.about-subtitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about-subtitle>.title-line {
+    width: 4rem;
+    height: 2px;
+    background: var(--primary-color);
+    border-radius: 50px;
+}
+
+.about-subtitle>h3 {
+    font-size: clamp(.9rem,2vw,1rem);
+    font-weight: 600;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about-heading>h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.content-container {
+    display: flex;
+    gap: 3rem;
+
+}
+
+.content-container>.about-card-container {
+    /* flex: 1; */
+    width: 100%;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-md);
+    padding: 1rem;
+    border-radius: 15px;
+}
+
+.about-image {
+    animation: none;
+    max-width: 400px;
+    aspect-ratio: 1/1;
+    position: relative;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    transition: var(--transition);
+}
+.about-image:hover{
+    transform: translateY(-4px);
+}
+
+.about-image>.glow {
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    border-radius: 50%;
+    filter: blur(35px);
+    opacity: .6;
+    background: radial-gradient(circle, rgba(37, 99, 235, .8), transparent 70%);
+}
+
+.about-image>.gradient-ring {
+    animation: none;
+    width: 100%;
+    height: 100%;
+    padding: 6px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.about-image>.gradient-ring>img {
+
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    border: 5px solid var(--surface-color);
+    box-shadow: var(--shadow-lg);
+    transition: var(--transition);
+}
+
+.about-card-container>.about-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+}
+
+.about-highlights>.about-experience-card,
+.about-project-card {
+    width: 100%;
+    min-height: 100px;
+    padding: 1.2rem;
+    border-radius: 20px;
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    transition: var(--transition);
+}
+.about-highlights > :is(.about-experience-card,
+.about-project-card):hover{
+    transform: translateY(-5px);
+}
+
+:is(.about-experience-card, .about-project-card, .info-card)>.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    font-size: clamp(1.2rem, 1.8rem, 2rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--icon-color);
+}
+:is(.about-experience-card, .about-project-card, .info-card)>.icon:hover {
+    transform: scale(1.1);
+}
+:is(.about-experience-card, .about-project-card) > :is(.experience-content, .projects-content){
+    padding-left: 1rem;
+}
+
+:is(.experience-content, .projects-content)>p:first-child {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+:is(.experience-content, .projects-content)>p:last-child {
+    color: var(--text-secondary);
+}
+
+.about-card-container>.availability-card {
+    width: 100%;
+    padding: 1.5rem;
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+    margin: 1rem 0;
+    transition: var(--transition);
+}
+.about-card-container>.availability-card:hover {
+    transform: translateY(-4px);
+}
+
+.availability-card>h2 {
+    color: var(--text-primary);
+}
+
+.availability-card>ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.availability-card>ul>li {
+    color: var(--text-secondary);
+    list-style-position: inside;
+    list-style-type: disc;
+
+}
+.availability-card>ul>li::marker {
+    color: var(--primary-color);
+
+}
+.about-resume-btn > a{
+    padding: .9rem 10px;
+    border: none;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    background: var(--primary-color);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    color: var(--btn-text);
+}
+.about-resume-btn > a:hover{
+    transform: translateY(-4px);
+    background: var(--primary-hover);
+    color: var(--surface-color);
+}
+
+
+.about-content {
+    width: 100%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.about-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.greet {
+    font-size: 1rem;
+}
+
+.name {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+}
+
+.title {
+    font-size: 1.2rem;
+}
+
+.about-description {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.about-description>p {
+    max-width: 500px;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+
+}
+
+.short-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    padding: .6rem;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.short-info>.info-card {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+    gap: 1rem;
+    transition: var(--transition);
+}
+.short-info>.info-card:hover {
+    transform: translateY(-4px);
+}
+
+.info-card>.info-text>h3 {
+    color: var(--text-primary);
+    font-size: 1.3rem;
+}
+
+.info-card>.info-text>p {
+    color: var(--text-secondary);
+}
+
+
+.about-skills {
+    margin-top: 1rem;
+}
+
+.about-skills>h2 {
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.skills>li {
+    padding: 0.7rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 99px;
+    cursor: pointer;
+    transition: 0.3s;
+    list-style: none;
+    border: 1px solid var(--primary-color);
+    background-color: var(--card-bg);
+    color: var(--text-primary);
+}
+
+.skills>li:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-4px);
+}

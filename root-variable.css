@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: var(--transition);
+    scroll-behavior: smooth;
+    margin-bottom: 0;
+    font-family: "Inter", "Roboto", "Montserrat", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+    margin-bottom: 0;
+}
+
+/* =========================================
+   LIGHT THEME (Default)
+   ========================================= */
+
+:root{
+
+    /* ===== MAIN BACKGROUND ===== */
+    /* Body ka background */
+    --bg-color: #F8FAFC;
+
+    /* Navbar, Cards, Sections */
+    --surface-color: #FFFFFF;
+
+    /* Alternate Section Background */
+    --section-bg: #F1F5F9;
+
+
+    /* ===== TEXT COLORS ===== */
+
+    /* Main Heading */
+    --text-primary: #0F172A;
+
+    /* Paragraph */
+    --text-secondary: #475569;
+
+    /* Small Text */
+    --text-light: #64748B;
+    --text-color: #f1eaea;
+
+
+    /* ===== PRIMARY BRAND COLOR ===== */
+
+    /* Buttons, Icons, Links */
+    --primary-color: #2563EB;
+
+    /* Hover Color */
+    --primary-hover: #1D4ED8;
+
+
+    /* ===== BUTTONS ===== */
+
+    /* Button Text */
+    --btn-text: #FFFFFF;
+
+    /* Secondary Button */
+    --btn-secondary: #E2E8F0;
+
+
+    /* ===== ICONS ===== */
+
+    /* Normal Icons */
+    --icon-color: #2563EB;
+    --icon-light: rgb(242, 231, 231);
+
+    /* Icon Hover */
+    --icon-hover: #1D4ED8;
+
+
+    /* ===== BORDERS ===== */
+
+    /* Card Border */
+    --border-color: #E2E8F0;
+
+
+    /* ===== CARDS ===== */
+
+    /* Card Background */
+    --card-bg: #FFFFFF;
+    --secondary-card-bg: #e5e5e5;
+
+
+    /* ===== NAVBAR ===== */
+
+    /* Navbar Background */
+    /* Navbar */
+    --navbar-bg: rgba(255, 255, 255, 0.97);
+
+    /* Navbar Links */
+    --nav-text: #0F172A;
+
+    /* Hover */
+    --nav-hover: #2563EB;
+
+    /* Active Link */
+    --nav-active: #2563EB;
+
+
+    /* ===== SHADOW ===== */
+
+    /* Cards, Buttons, Navbar */
+    --shadow-sm: 0 2px 8px rgba(15,23,42,0.05);
+
+    --shadow-md: 0 8px 24px rgba(15,23,42,0.08);
+
+    --shadow-lg: 0 15px 40px rgba(15,23,42,0.12);
+
+     /* Toggle */
+    --toggle-bg: #CBD5E1;
+    --toggle-ball: #FFFFFF;
+
+
+    /* ===== TRANSITION ===== */
+
+    --transition: all .35s ease;
+
+}
+
+/* =========================================
+   DARK THEME
+   ========================================= */
+
+body.dark{
+
+    /* ===== MAIN BACKGROUND ===== */
+    --bg-color: #0F172A;
+
+    --surface-color: #1E293B;
+
+    --section-bg: #172033;
+
+
+    /* ===== TEXT ===== */
+
+    --text-primary: #F8FAFC;
+
+    --text-secondary: #CBD5E1;
+
+    --text-light: #94A3B8;
+
+
+    /* ===== PRIMARY ===== */
+
+    --primary-color: #3B82F6;
+
+    --primary-hover: #60A5FA;
+
+
+    /* ===== BUTTON ===== */
+
+    --btn-text: #FFFFFF;
+
+    --btn-secondary: #334155;
+
+
+    /* ===== ICON ===== */
+
+    --icon-color: #60A5FA;
+
+    --icon-hover: #93C5FD;
+
+
+    /* ===== BORDER ===== */
+
+    --border-color: #334155;
+
+
+    /* ===== CARD ===== */
+
+    --card-bg: #1E293B;
+
+
+    /* ===== NAVBAR ===== */
+
+    /* Navbar */
+    --navbar-bg: rgba(15,23,42,.90);
+
+    /* Navbar Links */
+    --nav-text: #F8FAFC;
+
+    /* Hover */
+    --nav-hover: #60A5FA;
+
+    /* Active Link */
+    --nav-active: #60A5FA;
+
+    /* Toggle */
+    --toggle-bg: #2563EB;
+    --toggle-ball: #FFFFFF;
+
+
+
+    /* ===== SHADOW ===== */
+
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.2);
+
+    --shadow-md: 0 8px 24px rgba(0,0,0,0.3);
+
+    --shadow-lg: 0 15px 40px rgba(0,0,0,0.4);
+
+}
+
+
+@keyframes icon-move {
+    from {
+        opacity: 0;
+        transform: translateX(-130px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* scroll animation */
+
+/* Initial State */
+.hidden {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Final State */
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}

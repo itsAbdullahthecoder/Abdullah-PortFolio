@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    margin-bottom: 0;
+}
+
+
+#header {
+    background-color: var(--navbar-bg);
+    padding: 1rem 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-lg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logosec>img {
+    width: clamp(2.5rem, 3vw, 3rem);
+    height: clamp(2.5rem, 3vw, 3rem);
+    display: block;
+}
+
+.hdrnavsec>nav>ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 0;
+}
+
+.hdrnavsec>nav>ul>li {
+    list-style: none;
+    display: flex;
+}
+
+.hdrnavsec>nav>ul>li>a {
+    text-decoration: none;
+    color: var(--nav-text);
+    font-family: "Inter", "Roboto", "Montserrat", sans-serif;
+    font-size: clamp(0.9rem, 1vw, 1rem);
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    transition: var(--transition);
+}
+
+.hdrnavsec>nav>ul>li>a:hover {
+    color: var(--nav-hover);
+}
+
+.hdrnavsec>nav>ul>li>a:active {
+    border-bottom: 2px solid var(--primary);
+    color: var(--nav-active);
+}
+
+
+/* dark light mode btn */
+.checkbox {
+    opacity: 0;
+    position: absolute;
+}
+
+.checkbox-label {
+    background-color: var(--toggle-bg);
+    width: 50px;
+    height: 26px;
+    border-radius: 50px;
+    position: relative;
+    padding: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fa-moon {
+    color: #f1c40f;
+}
+
+.fa-sun {
+    color: #f39c12;
+}
+
+.checkbox-label .ball {
+    background-color: var(--toggle-ball);
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    border-radius: 50%;
+    transition: transform 0.2s linear;
+}
+
+.checkbox:checked+.checkbox-label .ball {
+    transform: translateX(24px);
+}
+
+/* hamburger icon */
+.menu-toggle {
+    display: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: var(--black-color);
+    transition: .3s ease;
+    z-index: 1001;
+}
+
+.menu-toggle i {
+    /* transition: .3s ease; */
+    font-size: 1.6rem;
+    color: var(--black-color);
+    transition: .35s ease;
+    color: var(--icon-color);
+}
+
+.menu-toggle i:hover {
+    color: var(--icon-hover);
+}

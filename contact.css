@@ -1,0 +1,317 @@
+#contact {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    background-color: var(--bg-color);
+    padding: 5rem clamp(2rem, 3vw, 3.5rem);
+}
+
+.contact-heading {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.contact-heading>.contact-subtitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contact-subtitle>.contact-title-line {
+    width: clamp(2rem, 4vw, 4rem);
+    height: 2px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+}
+
+.contact-subtitle>h3 {
+    font-size: clamp(.9rem, 2vw, 1rem);
+    color: var(--primary-color);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-heading>h2 {
+    font-size: clamp(2rem, 3vw, 3rem);
+    color: var(--text-primary);
+    font-weight: 700;
+    text-align: center;
+}
+
+.contact-heading>.contact-description {
+    max-width: 650px;
+    font-size: clamp(.9rem, 2vw, 1rem);
+    line-height: 1.8;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: .3rem;
+}
+
+
+.contact-container>.contact-information {
+    padding: 2rem 1rem;
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+}
+
+.contact-info-heading {
+    margin: 1rem 0;
+}
+
+.contact-info-heading>h3 {
+    color: var(--text-primary);
+    margin-bottom: .5rem;
+}
+
+.contact-info-heading>p {
+    color: var(--text-secondary);
+    max-width: 320px;
+}
+
+
+.contact-short-info>.info-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+    border-radius: 12px;
+    padding: .5rem 0;
+    padding-left: 1rem;
+    margin: .3rem 0;
+    border: 2px solid var(--border-color);
+}
+
+
+.social-icon-heading {
+    margin-top: 1rem;
+}
+
+.social-icon-heading>h3 {
+    color: var(--text-primary);
+}
+
+.social-icons-container>.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* contact form */
+.contact-form {
+    padding: 2rem 1rem;
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+}
+
+.contact-form>h3 {
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+}
+
+
+.name-wraper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: .7rem 0;
+
+}
+
+.name-wraper>i {
+    position: absolute;
+    left: 5px;
+    color: var(--text-secondary);
+}
+
+:is(.name-wraper, .email-wraper)>input {
+    padding: 5px 0;
+    padding-left: 2rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    color: var(--text-secondary);
+    width: 100%;
+}
+
+.email-wraper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: .7rem 0;
+}
+
+.email-wraper>i {
+    position: absolute;
+    left: 5px;
+    color: var(--text-secondary);
+}
+
+.project-wraper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: .7rem 0;
+}
+
+.project-wraper>i {
+    position: absolute;
+    left: 5px;
+    color: var(--text-secondary);
+}
+
+.project-wraper>select {
+    padding: 5px 0;
+    padding-left: 2rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    color: var(--text-secondary);
+    width: 100%;
+}
+
+.message-wraper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: .7rem 0;
+}
+
+.message-wraper>i {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: var(--text-secondary);
+}
+
+.message-wraper>textarea {
+    padding: 2rem 1rem 1rem 1rem;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    color: var(--text-secondary);
+    width: 100%;
+}
+
+/* submit button */
+.submit-button {
+    margin: 1.5rem 0;
+    padding: .7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--primary-color);
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.submit-button>i {
+    color: var(--text-color);
+}
+
+.submit-button>a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.submit-button:hover i {
+    animation: icon-move 1s ease-out 1 normal;
+
+}
+
+
+/* hire container */
+.hire-container {
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem 1rem;
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hire-container>.icon-content-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hire-icon {
+    background-color: var(--card-bg);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hire-container> .icon-content-container>.hire-icon:hover {
+    border-color: var(--primary-color);
+}
+
+.hire-icon>i {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.hire-icon>i:hover {
+    transform: scale(1.1);
+}
+
+.hire-container>.icon-content-container>.hire-content {
+    padding-left: 2rem;
+    max-width: 450px;
+}
+
+.hire-container>.icon-content-container>.hire-content>h3 {
+    color: var(--text-primary);
+    margin-bottom: .4rem;
+}
+
+.hire-container>.icon-content-container>.hire-content>p {
+    color: var(--text-secondary);
+}
+
+.hire-container>.hire-button {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    padding: .5rem 1.5rem;
+}
+
+.hire-container>.hire-button>a {
+    color: var(--text-color);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.hire-container>.hire-button>i {
+    color: var(--text-color);
+
+}

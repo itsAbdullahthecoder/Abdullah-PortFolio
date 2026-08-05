@@ -1,0 +1,204 @@
+#skills {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    min-height: calc(100vh - 80px);
+    background-color: var(--bg-color);
+    padding: 5rem clamp(1rem, 5vw, 6rem);
+}
+
+.skills-heading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.skills-heading>.skills-subtitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.skills-heading>.skills-subtitle>.skills-title-line {
+    width: clamp(2rem, 4vw, 4rem);
+    height: 2px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+}
+
+.skills-subtitle>h3 {
+    font-size: clamp(.9rem, 2vw, 1rem);
+    color: var(--primary-color);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.skills-heading>h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.skills-heading>.skills-description {
+    max-width: 650px;
+    font-size: clamp(.9rem, 2vw, 1rem);
+    line-height: 1.8;
+    color: var(--text-secondary);
+
+}
+
+
+
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.skill-category {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+    padding: clamp(1.2rem, 3vw, 2rem);
+    transition: var(--transition);
+    animation: skill-card-show 0.8s ease-out forwards;
+
+}
+
+@keyframes skill-card-show {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.skill-category:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--border-color);
+}
+
+.skill-category>.category-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0 1rem;
+    margin-bottom: 2rem;
+}
+
+.category-header>i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--icon-light);
+    font-size: 1.5rem;
+}
+
+.category-header h3 {
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.skill-list {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.skill-list>.skill-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    color: var(--icon-color);
+    font-size: 1.5rem;
+    transition: var(--transition);
+}
+
+.skill-list>.skill-icon:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.name-range-container {
+    width: 100%;
+}
+
+.skill-name {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .5rem;
+}
+
+.skill-name>h3 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.skill-name>span {
+    font-size: .9rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* progress bar */
+.skill-progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--border-color);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress-filled {
+    /* height: 100%;
+    width: var(--skill-width);
+    background: var(--primary-color);
+    border-radius: 50px;
+    animation: progress-animation 1.5s ease; */
+
+    width:0;
+    height:100%;
+    background: var(--primary-color);
+    border-radius:50px;
+    transition: width 1.5s ease;
+}
+
+@keyframes progress-animation {
+    from {
+        width: 0;
+    }
+
+    to {
+        max-width: 95%;
+    }
+}

@@ -1,0 +1,172 @@
+#footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    min-height: calc(100vh - 80px);
+    padding: 5rem clamp(2rem, 3vw, 4rem);
+    padding-bottom: .4rem;
+    background-color: var(--bg-color);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.short-about {
+    padding: 1.7rem 1rem;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-md);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.short-about>.introduction {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.short-about>.introduction>.logo>img {
+    width: 70px;
+    height: 70px;
+}
+
+.short-about>.introduction>.name-profession>h3 {
+    color: var(--text-primary);
+}
+
+.short-about>.introduction>.name-profession>h4 {
+    color: var(--primary-color);
+}
+
+.short-about>.short-paragraphs>p {
+    color: var(--text-secondary);
+}
+
+
+.quick-links {
+    padding: 1.7rem 1rem;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-md);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.quick-links>.quick-heading {
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+}
+
+.quick-links>.quick-heading>h3 {
+    color: var(--text-primary);
+}
+
+.quick-links>.quick-heading>span {
+    width: 2rem;
+    height: 2px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.quick-item>nav>ul>li {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.quick-item>nav>ul>li>i {
+    color: var(--primary-color);
+}
+
+.quick-item>nav>ul>li>a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 0 .7rem
+}
+
+
+.short-contacts {
+    padding: 1.7rem 1rem;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow-md);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.short-contacts>.footer-contact-heading {
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+}
+
+.short-contacts>.footer-contact-heading>h3 {
+    color: var(--text-primary);
+}
+
+.short-contacts>.footer-contact-heading>span {
+    width: 2rem;
+    height: 2px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.short-contacts>.flex {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+}
+
+.short-contacts>.flex>.contact-icon {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.short-contacts>.flex>.contact-icon > i {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+.short-contacts>.flex>a {
+    text-decoration: none;
+    color: var(--text-secondary);
+}
+
+#footer > .short-footer{
+    border-top: 2px solid var(--border-color);
+    padding: 1rem .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+.short-footer > .heart > i{
+    color: red;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.short-footer > .copyright-line > p:first-child{
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+}
+.short-footer > .copyright-line > p:last-child{
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+}
+.short-footer > .copyright-line > p:last-child > span{
+    color: var(--primary-color);
+    font-size: 1.3rem;
+}

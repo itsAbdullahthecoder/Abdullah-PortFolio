@@ -1,0 +1,161 @@
+#services {
+    width: 100%;
+    padding: 5rem clamp(2rem, 3vw, 3.5rem);
+    background-color: var(--bg-color);
+    position: relative;
+    overflow: auto;
+}
+
+.service-heading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.service-heading>.service-subtitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+
+}
+
+.service-heading>.service-subtitle>.service-title-line {
+    width: clamp(2rem, 4vw, 4rem);
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+}
+
+.service-subtitle>h3 {
+    font-size: clamp(.9rem, 2vw, 1rem);
+    color: var(--primary-color);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.service-heading>h2 {
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.service-heading>.service-description {
+    max-width: 650px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.service-container>.service-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    margin: 1.5rem 0;
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+}
+
+.service-container>.service-card:hover {
+    border: 3px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+}
+
+.service-container>.service-card>.service-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.service-card>.service-card-heading>.service-icon>i {
+    width: 70px;
+    height: 70px;
+    background-color: #9fb2dc;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    transition: var(--transition);
+}
+
+.service-card>.service-card-heading>.service-icon>i:hover {
+    transform: scale(1.1);
+}
+
+
+
+.service-card>.service-card-heading>.service-heading-content>h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+}
+
+.service-card>.service-card-heading>.service-heading-content>p {
+    color: var(--text-secondary);
+    margin: .5rem 0;
+}
+
+
+.service-card>.service-card-body>.service-feature {
+    padding: 1.5rem 0;
+}
+
+
+.service-card-body>.service-feature>ul>li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    line-height: 2;
+    color: var(--text-secondary);
+}
+
+.service-card-body>.service-feature>ul>li>i {
+    color: var(--primary-color);
+}
+
+.service-card>.service-card-body>.cta-button {
+    margin: 1rem 0 2rem;
+}
+
+.service-card>.service-card-body>.cta-button>a {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: .6rem 0;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+.service-card>.service-card-body>.cta-button>a:hover {
+    box-shadow: var(--shadow-sm);
+    color: var(--text-color);
+    border: 2px solid var(--primary-color);
+    background-color: var(--primary-hover);
+}
+.service-card>.service-card-body>.cta-button>a>i:hover{
+    transform: translateX(20px);
+    color: var(--icon-hover);
+}
